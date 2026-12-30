@@ -1,0 +1,1 @@
+Infers NDJSON field types from rotation rules defined in a TOML config and prints a sorted CSV schema summary; supports -q to silence status output.
